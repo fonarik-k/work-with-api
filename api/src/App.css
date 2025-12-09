@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+}
+.box{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.small{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.small p{
+  color: rgba(152, 152, 152, 1);
+  font-family: Roboto;
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.h1{
+  font-family: Roboto;
+font-weight: 500;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
